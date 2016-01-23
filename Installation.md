@@ -12,9 +12,9 @@
 
 ```bash
 sudo apt-get install python3 python3-pip
-wget https://github.com/ugcoder/Py-URL-Shortener/archive/master.zip
-unzip Py-URL-Shortener-master.zip
-cd Py-URL-Shortener-master
+wget https://github.com/ugcoder/Py-URL-Shortener/archive/v1.0.zip
+unzip Py-URL-Shortener-1.0.zip
+cd Py-URL-Shortener-1.0
 pip3 install -r requirements.txt
 ```
 
@@ -25,9 +25,9 @@ pip3 install virtualenv
 virtualenv Py-URL-Shortener
 cd Py-URL-Shortener
 source bin/activate
-wget https://github.com/ugcoder/Py-URL-Shortener/archive/master.zip
-unzip Py-URL-Shortener-master.zip
-cd Py-URL-Shortener-master
+wget https://github.com/ugcoder/Py-URL-Shortener/archive/v1.0.zip
+unzip Py-URL-Shortener-1.0.zip
+cd Py-URL-Shortener-1.0
 pip install -r requirements.txt
 ```
 Okay! We have set up almost everything. Now we need **MySQL/MariaDB** as database system. As I prefer MariaDB, I am showing how to install it's latest version
