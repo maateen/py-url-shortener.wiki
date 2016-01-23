@@ -4,7 +4,7 @@
 
 #What have beed used?
 
-- **Python3:** Yah! It's high time we should use Python3 instead of Python3 and I have started the journey already.
+- **Python3:** Yah! It's high time we should use Python3 instead of Python2 and I have started the journey already.
 
 - **Flask:** Flask is a microframework for Python based on [Werkzeug](http://werkzeug.pocoo.org/), [Jinja 2](http://jinja.pocoo.org/docs/dev/)  and good intentions. And before you ask: It's [BSD licensed](https://opensource.org/licenses/BSD-3-Clause)!
 
