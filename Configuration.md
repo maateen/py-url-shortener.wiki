@@ -1,10 +1,10 @@
-#Configuration
+# Configuration
 
 Hope you have already gone through [Installation](https://github.com/ugcoder/Py-URL-Shortener/wiki/Installation) page and after that come here. If not, please gone through [Installation](https://github.com/ugcoder/Py-URL-Shortener/wiki/Installation) page first. 
 
 >Note: I using Ubuntu 14.04 LTS terminal to play with following commands.
 
-####Creating a Database in MySQL/MariaDB
+#### Creating a Database in MySQL/MariaDB
 
 - Log into MySQL/MariaDB using the following command:
 
@@ -26,7 +26,7 @@ GRANT ALL ON shortener.* TO myusername@localhost IDENTIFIED BY 'mypasword';
 ```mysql
 exit;
 ```
-####Configuring config.py
+#### Configuring config.py
 
 Hope you have found config.py already. It is in Py-URL-Shortener folder, where requirements.txt exists. Open it in your favorite editor. The first line looks as follows:
 
@@ -40,7 +40,7 @@ SQLALCHEMY_DATABASE_URI = 'mysql+pymysql://myusername:mypassword@localhost/short
 ```
 There are still some things you can set. But most of them need to be set up on production. Just read the relevent comment.
 
-####Working with manage.py
+#### Working with manage.py
 
 Just now, manage.py takes only one arguement 'syncdb' and create all tables already declared in app/models.py.
 
@@ -50,7 +50,7 @@ python3 manage.py syncdb
 ```
 >Note: Everytime you run 'python3 manage.py syncdb' on your terminal, your previous tables will be dropped and new tables will be created. So play with attention, dude!
 
-####Running and Enjoying
+#### Running and Enjoying
 
 ```bash
 cd /path/to/Py-URL-Shortener/
@@ -63,4 +63,4 @@ Hope you will see the following output on the terminal:
  * Debugger is active!
  * Debugger pin code: xxx-xxx-xxx
 ```
-Now open your favorite browser, and hit http://127.0.0.1:5000/. Hope you are seeing the homepage now . (See [Screenshots](https://github.com/ugcoder/Py-URL-Shortener/wiki/Screenshots))
+Now open your favorite browser, and hit http://127.0.0.1:5000/. Hope you are seeing the homepage now. (See [Screenshots](https://github.com/ugcoder/Py-URL-Shortener/wiki/Screenshots))
