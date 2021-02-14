@@ -1,4 +1,4 @@
-#Open API Documentation
+# Open API Documentation
 
 We have developed an API for developers. With this API, developers can use your website to create short URL by requesting in a pre-determined manner.
 
@@ -6,7 +6,7 @@ Let's say you have set up Py-URL-Shortener as http://example.com.
 
 ==API version-1.0==
 
-####Creation
+#### Creation
 
 - **API:** 
     - http://example.com/api/v1.0/
@@ -25,7 +25,7 @@ Let's say you have set up Py-URL-Shortener as http://example.com.
 
 >Note: The data come to the API must be marked as JSON. Also, the data returned by the API will be in JSON format.
 
-####Example
+#### Example
 
 On Terminal we will run the following command:
 
@@ -42,4 +42,5 @@ Hope, it will produce something like below:
   "state": "ok"
 }
 ```
+
 That's all till now.
